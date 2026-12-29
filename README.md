@@ -16,13 +16,12 @@ Most digital marketing relies on guesswork and vanity metrics. Because I come fr
 |---|---|---|
 | DevOps Apprentice | Tech Axis, Lalitpur | 2026 – present |
 | Software Implementation Specialist | Midas Health Services | 2025 |
-| Web Intern | Amplify Technology | 2025 |
+| Web Intern /Technical SEO | Amplify Technology | 2025 |
 
 ## 🎓 Education
 
 - BCA (current), Tribhuvan University affiliated
 - +2 Science, Nepal APF School, Kirtipur
-
 ## 🧰 Stack: working with and learning
 
 ### CloudOps, AWS & Networking
